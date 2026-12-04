@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Jalil Ahmad Fazeli — Developer Command Center</title>
+<desc id="desc">A restrained dark slate command-center banner for a software developer focused on automation, financial software and practical tools.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1119"/><stop offset=".58" stop-color="#151f2b"/><stop offset="1" stop-color="#202d3b"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9a7436"/><stop offset=".55" stop-color="#d0a85c"/><stop offset="1" stop-color="#f0d49a"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#94a3b8" stroke-opacity=".09" stroke-width="1"/></pattern>
+  <radialGradient id="glow"><stop stop-color="#64748b" stop-opacity=".24"/><stop offset="1" stop-color="#64748b" stop-opacity="0"/></radialGradient>
+  <style>
+    text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    .muted{fill:#94a3b8}.white{fill:#edf2f7}.gold{fill:#d0a85c}
+    .line{stroke:#d0a85c;stroke-opacity:.65;fill:none}
+    .pulse{animation:pulse 5s ease-in-out infinite}
+    .orbit{transform-origin:1000px 168px;animation:orbit 32s linear infinite}
+    @keyframes pulse{0%,100%{opacity:.42}50%{opacity:.9}}
+    @keyframes orbit{to{transform:rotate(360deg)}}
+    @media(prefers-reduced-motion:reduce){.pulse,.orbit{animation:none}}
+  </style>
+</defs>
+<rect width="1200" height="340" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="340" rx="22" fill="url(#grid)"/>
+<ellipse cx="990" cy="165" rx="310" ry="245" fill="url(#glow)"/>
+<path d="M0 292H1200" stroke="#94a3b8" stroke-opacity=".18"/>
+<path d="M54 50H350" stroke="url(#gold)" stroke-width="3"/>
+<text x="56" y="91" class="gold" font-size="13" letter-spacing="4">DEVELOPER COMMAND CENTER</text>
+<text x="54" y="163" class="white" font-size="47" font-weight="720" letter-spacing="-1.4">JALIL AHMAD FAZELI</text>
+<text x="57" y="202" class="muted" font-size="20">Automation-Focused Software Developer</text>
+<g transform="translate(57 244)">
+  <rect width="104" height="30" rx="6" fill="#263545" stroke="#64748b" stroke-opacity=".45"/>
+  <text x="52" y="20" text-anchor="middle" class="white" font-size="12" letter-spacing="1.2">PYTHON</text>
+  <rect x="114" width="130" height="30" rx="6" fill="#263545" stroke="#64748b" stroke-opacity=".45"/>
+  <text x="179" y="20" text-anchor="middle" class="white" font-size="12" letter-spacing="1.2">JAVASCRIPT</text>
+  <rect x="254" width="62" height="30" rx="6" fill="#263545" stroke="#64748b" stroke-opacity=".45"/>
+  <text x="285" y="20" text-anchor="middle" class="white" font-size="12" letter-spacing="1.2">C#</text>
+  <rect x="326" width="104" height="30" rx="6" fill="#263545" stroke="#64748b" stroke-opacity=".45"/>
+  <text x="378" y="20" text-anchor="middle" class="white" font-size="12" letter-spacing="1.2">FINTECH</text>
+</g>
+<g transform="translate(905 168)">
+  <circle r="116" fill="none" stroke="#94a3b8" stroke-opacity=".16" stroke-width="1"/>
+  <circle r="86" fill="none" stroke="#94a3b8" stroke-opacity=".2" stroke-dasharray="3 8"/>
+  <circle r="57" fill="#1b2937" stroke="#d0a85c" stroke-opacity=".55"/>
+  <path d="M-31 0H31M0 -31V31" class="line" stroke-width="1.5"/>
+  <circle r="8" fill="#d0a85c" class="pulse"/>
+  <g class="orbit"><circle cx="0" cy="-116" r="5" fill="#d0a85c"/><circle cx="0" cy="-86" r="3" fill="#e2e8f0"/></g>
+  <g fill="#94a3b8" font-size="10" letter-spacing="2"><text x="-30" y="-143">BUILD</text><text x="102" y="4">SHIP</text><text x="-24" y="143">IMPROVE</text></g>
+</g>
+<text x="56" y="319" class="muted" font-size="11" letter-spacing="2.5">THINK  /  BUILD  /  MEASURE</text>
+<text x="1142" y="319" text-anchor="end" class="muted" font-size="11" letter-spacing="2">SOFTWARE · AUTOMATION · FINANCE</text>
+</svg>
