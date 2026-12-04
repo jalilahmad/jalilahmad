@@ -92,6 +92,8 @@ A Python tool that connects to MetaTrader 5, reads Market Watch symbols, calcula
 **Stack:** Python · MetaTrader 5 · Streamlit  
 **Focus:** Market monitoring · Price zones · Alerts
 
+<div align="center"><img src="https://raw.githubusercontent.com/jalilahmad/mt5_zone_monitor/main/assets/indicator_preview.png" width="100%" alt="MT5 Zone Monitor indicator preview" /></div>
+
 [Open repository](https://github.com/jalilahmad/mt5_zone_monitor)
 
 </td>
@@ -135,6 +137,8 @@ A DeepSeek Harness plugin that displays whether the current API pricing period i
 
 **Stack:** JavaScript · DeepSeek Harness plugin  
 **Focus:** Local scheduling · Desktop tooling · Lightweight UI
+
+<div align="center"><img src="https://raw.githubusercontent.com/jalilahmad/deepseek-peak-indicator/main/docs/screenshots/01-indicator-sidebar.png" width="100%" alt="DeepSeek Peak Indicator in the application sidebar" /></div>
 
 [Open repository](https://github.com/jalilahmad/deepseek-peak-indicator)
 
