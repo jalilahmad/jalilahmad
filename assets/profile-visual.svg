@@ -9,12 +9,27 @@
     <linearGradient id="cardAccent" x1="0" y1="0" x2="1" y2="0">
       <stop stop-color="#35D6C5"/><stop offset=".55" stop-color="#5B8CFF"/><stop offset="1" stop-color="#A78BFA"/>
     </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="960" y2="1260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset=".55" stop-color="#FBFDFF"/>
+      <stop offset="1" stop-color="#F7FAFF"/>
+    </linearGradient>
+    <radialGradient id="washTeal" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(90 710) rotate(35) scale(470 330)">
+      <stop stop-color="#35D6C5" stop-opacity=".075"/>
+      <stop offset="1" stop-color="#35D6C5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="washBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(870 1080) rotate(145) scale(520 390)">
+      <stop stop-color="#5B8CFF" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#5B8CFF" stop-opacity="0"/>
+    </radialGradient>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M24 0H0V24" stroke="#94A3B8" stroke-opacity=".055" stroke-width="1"/>
+      <path d="M24 0H0V24" stroke="#94A3B8" stroke-opacity=".065" stroke-width="1"/>
     </pattern>
   </defs>
 
-  <rect x="1" y="1" width="958" height="1258" rx="22" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity=".8"/>
+  <rect x="1" y="1" width="958" height="1258" rx="22" fill="url(#page)" stroke="#CBD5E1" stroke-opacity=".8"/>
+  <rect x="2" y="2" width="956" height="1256" rx="21" fill="url(#washTeal)"/>
+  <rect x="2" y="2" width="956" height="1256" rx="21" fill="url(#washBlue)"/>
   <rect x="2" y="2" width="956" height="1256" rx="21" fill="url(#grid)"/>
 
   <!-- Original approved abstract systems banner: geometry and accents retained -->
@@ -47,24 +62,24 @@
 
   <g font-family="Arial, Helvetica, sans-serif">
     <rect x="72" y="652" width="396" height="94" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-opacity=".8"/>
-    <rect x="72" y="652" width="3" height="94" rx="1.5" fill="#35D6C5"/>
-    <text x="94" y="686" fill="#1E293B" font-size="17" font-weight="700">Automation &amp; productivity</text>
-    <text x="94" y="715" fill="#64748B" font-size="13">Browser workflows · Desktop processes · Scheduling</text>
+    <rect x="84" y="664" width="3" height="70" rx="1.5" fill="#35D6C5"/>
+    <text x="104" y="686" fill="#1E293B" font-size="17" font-weight="700">Automation &amp; productivity</text>
+    <text x="104" y="715" fill="#64748B" font-size="13">Browser workflows · Desktop processes · Scheduling</text>
 
     <rect x="492" y="652" width="396" height="94" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-opacity=".8"/>
-    <rect x="492" y="652" width="3" height="94" rx="1.5" fill="#5B8CFF"/>
-    <text x="514" y="686" fill="#1E293B" font-size="17" font-weight="700">Financial &amp; market tools</text>
-    <text x="514" y="715" fill="#64748B" font-size="13">Accounting workflows · Market monitoring · Trading</text>
+    <rect x="504" y="664" width="3" height="70" rx="1.5" fill="#5B8CFF"/>
+    <text x="524" y="686" fill="#1E293B" font-size="17" font-weight="700">Financial &amp; market tools</text>
+    <text x="524" y="715" fill="#64748B" font-size="13">Accounting workflows · Market monitoring · Trading</text>
 
     <rect x="72" y="762" width="396" height="94" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-opacity=".8"/>
-    <rect x="72" y="762" width="3" height="94" rx="1.5" fill="#A78BFA"/>
-    <text x="94" y="796" fill="#1E293B" font-size="17" font-weight="700">Software &amp; integrations</text>
-    <text x="94" y="825" fill="#64748B" font-size="13">Python utilities · JavaScript apps · C# software</text>
+    <rect x="84" y="774" width="3" height="70" rx="1.5" fill="#A78BFA"/>
+    <text x="104" y="796" fill="#1E293B" font-size="17" font-weight="700">Software &amp; integrations</text>
+    <text x="104" y="825" fill="#64748B" font-size="13">Python utilities · JavaScript apps · C# software</text>
 
     <rect x="492" y="762" width="396" height="94" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-opacity=".8"/>
-    <rect x="492" y="762" width="3" height="94" rx="1.5" fill="#35D6C5"/>
-    <text x="514" y="796" fill="#1E293B" font-size="17" font-weight="700">Developer tools &amp; experiments</text>
-    <text x="514" y="825" fill="#64748B" font-size="13">Browser extensions · AI-assisted development</text>
+    <rect x="504" y="774" width="3" height="70" rx="1.5" fill="#35D6C5"/>
+    <text x="524" y="796" fill="#1E293B" font-size="17" font-weight="700">Developer tools &amp; experiments</text>
+    <text x="524" y="825" fill="#64748B" font-size="13">Browser extensions · AI-assisted development</text>
   </g>
 
   <path d="M72 890H888" stroke="#CBD5E1" stroke-opacity=".8"/>
@@ -72,24 +87,24 @@
 
   <g font-family="Arial, Helvetica, sans-serif">
     <rect x="72" y="952" width="396" height="82" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity=".9"/>
-    <rect x="72" y="952" width="3" height="82" rx="1.5" fill="#35D6C5"/>
-    <text x="92" y="982" fill="#1E293B" font-size="16" font-weight="700">MT5 Zone Monitor</text>
-    <text x="92" y="1009" fill="#64748B" font-size="13">Market-zone monitoring and price alerts · Python</text>
+    <rect x="84" y="964" width="3" height="58" rx="1.5" fill="#35D6C5"/>
+    <text x="102" y="982" fill="#1E293B" font-size="16" font-weight="700">MT5 Zone Monitor</text>
+    <text x="102" y="1009" fill="#64748B" font-size="13">Market-zone monitoring and price alerts · Python</text>
 
     <rect x="492" y="952" width="396" height="82" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity=".9"/>
-    <rect x="492" y="952" width="3" height="82" rx="1.5" fill="#5B8CFF"/>
-    <text x="512" y="982" fill="#1E293B" font-size="16" font-weight="700">Qoder Daily Claim</text>
-    <text x="512" y="1009" fill="#64748B" font-size="13">Windows desktop workflow automation · JavaScript</text>
+    <rect x="504" y="964" width="3" height="58" rx="1.5" fill="#5B8CFF"/>
+    <text x="522" y="982" fill="#1E293B" font-size="16" font-weight="700">Qoder Daily Claim</text>
+    <text x="522" y="1009" fill="#64748B" font-size="13">Windows desktop workflow automation · JavaScript</text>
 
     <rect x="72" y="1048" width="396" height="82" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity=".9"/>
-    <rect x="72" y="1048" width="3" height="82" rx="1.5" fill="#A78BFA"/>
-    <text x="92" y="1078" fill="#1E293B" font-size="16" font-weight="700">DeepSeek Peak Indicator</text>
-    <text x="92" y="1105" fill="#64748B" font-size="13">Local pricing-period indicator · JavaScript</text>
+    <rect x="84" y="1060" width="3" height="58" rx="1.5" fill="#A78BFA"/>
+    <text x="102" y="1078" fill="#1E293B" font-size="16" font-weight="700">DeepSeek Peak Indicator</text>
+    <text x="102" y="1105" fill="#64748B" font-size="13">Local pricing-period indicator · JavaScript</text>
 
     <rect x="492" y="1048" width="396" height="82" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity=".9"/>
-    <rect x="492" y="1048" width="3" height="82" rx="1.5" fill="#35D6C5"/>
-    <text x="512" y="1078" fill="#1E293B" font-size="16" font-weight="700">ChatGPT RTL Switcher</text>
-    <text x="512" y="1105" fill="#64748B" font-size="13">RTL/LTR control for bilingual interfaces · Extension</text>
+    <rect x="504" y="1060" width="3" height="58" rx="1.5" fill="#35D6C5"/>
+    <text x="522" y="1078" fill="#1E293B" font-size="16" font-weight="700">ChatGPT RTL Switcher</text>
+    <text x="522" y="1105" fill="#64748B" font-size="13">RTL/LTR control for bilingual interfaces · Extension</text>
   </g>
 
   <path d="M72 1164H888" stroke="#CBD5E1" stroke-opacity=".8"/>
