@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" fill="none">
+  <defs>
+    <linearGradient id="a" x1="80" y1="30" x2="850" y2="210" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#35D6C5"/><stop offset=".52" stop-color="#5B8CFF"/><stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#35D6C5" stop-opacity=".2"/><stop offset="1" stop-color="#8B5CF6" stop-opacity=".04"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" stroke="currentColor" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="228" rx="22" stroke="currentColor" stroke-opacity=".16"/>
+  <rect x="2" y="2" width="956" height="226" rx="21" fill="url(#grid)"/>
+  <circle cx="480" cy="115" r="148" stroke="url(#a)" stroke-opacity=".28" stroke-dasharray="3 9"/>
+  <circle cx="480" cy="115" r="112" stroke="currentColor" stroke-opacity=".13"/>
+  <path d="M84 174 214 44h116M630 185l104-104h142" stroke="url(#a)" stroke-width="1.5" stroke-linecap="round" opacity=".65"/>
+  <path d="M150 198h165m330-166h165" stroke="currentColor" stroke-opacity=".18"/>
+  <rect x="388" y="48" width="184" height="134" rx="26" fill="url(#b)" stroke="url(#a)" stroke-opacity=".8"/>
+  <path d="m435 91-25 24 25 24M525 91l25 24-25 24M500 83l-40 83" stroke="url(#a)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="214" cy="44" r="5" fill="#35D6C5"/><circle cx="876" cy="81" r="5" fill="#A78BFA"/>
+  <circle cx="315" cy="198" r="3" fill="#5B8CFF"/><circle cx="630" cy="19" r="3" fill="#35D6C5"/>
+  <g fill="currentColor" fill-opacity=".42" font-family="monospace" font-size="10" letter-spacing="2">
+    <text x="72" y="32">BUILD / AUTOMATE / IMPROVE</text>
+    <text x="730" y="211">SYSTEMS IN MOTION</text>
+  </g>
+</svg>
