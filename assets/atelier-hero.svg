@@ -1,15 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="430" viewBox="0 0 1440 430" role="img" aria-labelledby="title desc">
-<title id="title">The Systems Atelier — Jalil Ahmad Fazeli</title>
-<desc id="desc">An editorial charcoal, ivory, muted gold and slate-blue identity for a software developer focused on automation and financial systems.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="460" viewBox="0 0 1440 460" role="img" aria-labelledby="title desc">
+<title id="title">Jalil Ahmad Fazeli — Software with purpose</title>
+<desc id="desc">A minimal editorial composition with a warm ivory canvas, charcoal typography, muted gold details and an abstract system diagram.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171A1F"/><stop offset=".58" stop-color="#202A34"/><stop offset="1" stop-color="#303C48"/></linearGradient>
-  <linearGradient id="gold" x1="0" x2="1"><stop stop-color="#80663E"/><stop offset=".55" stop-color="#B99A5E"/><stop offset="1" stop-color="#D9C18F"/></linearGradient>
-  <radialGradient id="glow"><stop stop-color="#B99A5E" stop-opacity=".18"/><stop offset="1" stop-color="#B99A5E" stop-opacity="0"/></radialGradient>
-  <pattern id="grain" width="120" height="120" patternUnits="userSpaceOnUse"><circle cx="12" cy="18" r=".7" fill="#F3EFE6" opacity=".13"/><circle cx="73" cy="92" r=".6" fill="#F3EFE6" opacity=".10"/><circle cx="102" cy="33" r=".5" fill="#F3EFE6" opacity=".12"/></pattern>
-  <style>.eyebrow{font:600 15px Consolas,monospace;letter-spacing:5px;fill:#B99A5E}.name{font:500 66px Georgia,serif;fill:#F3EFE6;letter-spacing:-1.5px}.sub{font:400 22px Arial,sans-serif;fill:#C2C9CE;letter-spacing:1px}.meta{font:500 13px Consolas,monospace;fill:#AAB4BC;letter-spacing:2px}</style>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4F0E8"/><stop offset="1" stop-color="#E7E1D5"/></linearGradient>
+  <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#202831"/><stop offset="1" stop-color="#354653"/></linearGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#52616A" stroke-opacity=".10" stroke-width="1"/></pattern>
+  <style>
+    .kicker{font:600 13px 'Courier New',monospace;letter-spacing:4px;fill:#8B7045}
+    .headline{font:500 70px Georgia,serif;letter-spacing:-2px;fill:#202831}
+    .name{font:400 25px Arial,sans-serif;letter-spacing:1px;fill:#52616A}
+    .micro{font:600 11px 'Courier New',monospace;letter-spacing:2.2px;fill:#6D777A}
+    .node{font:600 12px 'Courier New',monospace;letter-spacing:1px;fill:#F4F0E8}
+  </style>
 </defs>
-<rect width="1440" height="430" rx="18" fill="url(#bg)"/><rect width="1440" height="430" rx="18" fill="url(#grain)"/><ellipse cx="1190" cy="155" rx="420" ry="300" fill="url(#glow)"/>
-<path d="M1010 0V430M1050 0V430" stroke="#AAB4BC" stroke-opacity=".08"/><path d="M1090 330L1290 130L1440 280" fill="none" stroke="#B99A5E" stroke-opacity=".24"/><path d="M1115 355L1315 155L1440 280" fill="none" stroke="#B99A5E" stroke-opacity=".12"/>
-<circle cx="1260" cy="210" r="126" fill="none" stroke="#B99A5E" stroke-opacity=".18"/><circle cx="1260" cy="210" r="96" fill="none" stroke="#B99A5E" stroke-opacity=".13"/><path d="M1260 60V360M1110 210H1410" stroke="#B99A5E" stroke-opacity=".10"/>
-<path d="M60 66H180" stroke="url(#gold)" stroke-width="2"/><text x="60" y="105" class="eyebrow">INDEPENDENT SOFTWARE · AUTOMATION</text><text x="60" y="218" class="name">The Systems Atelier</text><text x="62" y="270" class="sub">Jalil Ahmad Fazeli</text><text x="62" y="330" class="meta">PRACTICAL TOOLS / FINANCIAL SYSTEMS / DEVELOPER UTILITIES</text><path d="M60 374H1380" stroke="#F3EFE6" stroke-opacity=".16"/><text x="60" y="402" class="meta">DESIGNING SOFTWARE THAT REMOVES FRICTION</text><text x="1380" y="402" text-anchor="end" class="meta">EST. IN CURIOSITY</text><path d="M60 66V364" stroke="#B99A5E" stroke-opacity=".6" stroke-width="2"/><circle cx="1260" cy="210" r="7" fill="#B99A5E"/>
+<rect width="1440" height="460" rx="18" fill="url(#paper)"/>
+<rect width="1440" height="460" rx="18" fill="url(#grid)"/>
+<path d="M72 66H180" stroke="#A48755" stroke-width="3"/>
+<text x="72" y="101" class="kicker">INDEPENDENT SOFTWARE DEVELOPER</text>
+<text x="72" y="213" class="headline">Make complexity</text>
+<text x="72" y="290" class="headline">useful.</text>
+<text x="76" y="346" class="name">Jalil Ahmad Fazeli</text>
+<text x="76" y="399" class="micro">AUTOMATION  /  FINANCIAL SOFTWARE  /  DEVELOPER TOOLS</text>
+<g transform="translate(965 72)">
+  <rect x="0" y="0" width="390" height="310" rx="12" fill="url(#ink)"/>
+  <path d="M32 40H358M32 270H358" stroke="#D7C49C" stroke-opacity=".22"/>
+  <text x="34" y="29" class="micro" fill="#D7C49C">FROM PROBLEM TO SYSTEM</text>
+  <g fill="none" stroke="#B99A63" stroke-width="1.6">
+    <path d="M195 72V106M195 146V177M195 217V247"/>
+    <path d="M95 126H295M95 197H295" stroke-opacity=".45"/>
+    <circle cx="195" cy="126" r="20" fill="#B99A63" fill-opacity=".16"/>
+    <circle cx="195" cy="197" r="20" fill="#B99A63" fill-opacity=".16"/>
+  </g>
+  <g fill="#B99A63"><circle cx="195" cy="72" r="4"/><circle cx="195" cy="247" r="4"/><circle cx="95" cy="126" r="3"/><circle cx="295" cy="126" r="3"/><circle cx="95" cy="197" r="3"/><circle cx="295" cy="197" r="3"/></g>
+  <g text-anchor="middle">
+    <text x="195" y="81" class="node">OBSERVE</text>
+    <text x="195" y="130" class="node">DESIGN</text>
+    <text x="195" y="201" class="node">BUILD</text>
+    <text x="195" y="263" class="node">REFINE</text>
+  </g>
+  <text x="34" y="294" class="micro" fill="#D7C49C">SMALL SYSTEMS. REAL-WORLD VALUE.</text>
+</g>
+<path d="M72 430H1355" stroke="#202831" stroke-opacity=".18"/>
+<text x="1355" y="449" text-anchor="end" class="micro">EST. IN CURIOSITY</text>
 </svg>
