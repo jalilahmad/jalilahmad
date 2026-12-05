@@ -1,25 +1,26 @@
 <div align="center">
 
+<img src="./assets/profile-visual.svg" alt="Abstract technology and systems visual" width="100%" />
+
 # Jalil Ahmad Fazeli
 
-**Software Developer**
+**Software Developer · Automation & Tools**
 
-Automation · Financial Software · Developer Tools
-
-[GitHub](https://github.com/jalilahmad) · [Repositories](https://github.com/jalilahmad?tab=repositories)
+[GitHub](https://github.com/jalilahmad) &nbsp;·&nbsp; [Repositories](https://github.com/jalilahmad?tab=repositories)
 
 </div>
 
 ---
 
-### Selected Projects
+### Selected Work
 
-- [MT5 Zone Monitor](https://github.com/jalilahmad/mt5_zone_monitor) — Market monitoring and price-zone alerts.
-- [Qoder Daily Claim](https://github.com/jalilahmad/qoder-daily-claim) — Windows desktop workflow automation.
-- [DeepSeek Peak Indicator](https://github.com/jalilahmad/deepseek-peak-indicator) — Local pricing-period indicator for DeepSeek.
-- [ChatGPT RTL Switcher](https://github.com/jalilahmad/ChatGPT-RTL-Switcher) — RTL/LTR control for ChatGPT interfaces.
+| Project | Focus |
+|---|---|
+| [MT5 Zone Monitor](https://github.com/jalilahmad/mt5_zone_monitor) | Market monitoring & alerts |
+| [Qoder Daily Claim](https://github.com/jalilahmad/qoder-daily-claim) | Desktop workflow automation |
+| [DeepSeek Peak Indicator](https://github.com/jalilahmad/deepseek-peak-indicator) | Local pricing indicator |
+| [ChatGPT RTL Switcher](https://github.com/jalilahmad/ChatGPT-RTL-Switcher) | Interface direction control |
 
----
-
-**Python · JavaScript · C#**
-
+<p align="center">
+  <sub>Python &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; C#</sub>
+</p>
