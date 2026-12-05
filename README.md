@@ -1,307 +1,438 @@
+# The Systems Atelier
+
 <div align="center">
 
-<img src="./assets/command-center.svg" width="100%" alt="Jalil Ahmad Fazeli Developer Command Center" />
+<img src="./assets/atelier-hero.svg" width="100%" alt="Jalil Ahmad Fazeli — The Systems Atelier" />
 
-<br />
+<a href="https://github.com/jalilahmad?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE_THE_WORK-171A1F?style=for-the-badge&logo=github&logoColor=F3EFE6" alt="Explore repositories" />
+</a>
 
-<a href="https://github.com/jalilahmad?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-172331?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore repositories" /></a>
-<a href="https://github.com/jalilahmad"><img src="https://img.shields.io/badge/GITHUB_PROFILE-172331?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub profile" /></a>
-
-<br /><br />
-
-<img src="https://komarev.com/ghpvc/?username=jalilahmad&style=flat-square&color=64748b&label=PROFILE+VIEWS" alt="Profile views" />
+<sub>SOFTWARE · AUTOMATION · FINANCIAL SYSTEMS</sub>
 
 </div>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
 
 <table>
 <tr>
-<td width="32%" valign="top">
-<div align="center">
+<td width="31%" valign="top" align="center">
 
-<img src="https://avatars.githubusercontent.com/u/6159444?v=4" width="150" alt="Jalil Ahmad Fazeli" />
+<img src="https://avatars.githubusercontent.com/u/6159444?v=4" width="172" alt="Jalil Ahmad Fazeli" />
 
-<h2>Jalil Ahmad Fazeli</h2>
+### Jalil Ahmad Fazeli
 
-<strong>Automation-Focused<br/>Software Developer</strong>
+**Software Developer**
 
-<br/><br/>
+Automation · Financial Systems
 
-<img src="https://img.shields.io/badge/FOCUS-AUTOMATION-D0A85C?style=flat-square" alt="Focus: automation" />
+**PRIMARY LANGUAGES**
 
-</div>
-
-**ROLE**  
-Software Developer
-
-**CORE**  
 Python · JavaScript · C#
 
-**INTERESTS**  
-Automation · FinTech · Trading · Accounting
+**CURRENT INTERESTS**
 
-**APPROACH**  
-Think → Build → Measure
+Automation  
+Financial software  
+Trading systems  
+Developer tools
 
 </td>
-<td width="68%" valign="top">
+<td width="69%" valign="top">
 
-## System overview
+### SOFTWARE SHOULD REMOVE FRICTION.
 
-I design and build practical software that removes repetitive work, connects disconnected processes, and turns complicated workflows into useful tools.
+# I build practical systems for repetitive, financial and data-driven work.
 
-My work brings together:
+My work combines software engineering with an interest in automation, accounting workflows, market monitoring and small tools that solve clear operational problems.
 
-- **Automation** — workflow, desktop and browser systems
-- **Financial software** — accounting tools, market monitoring and trading utilities
-- **Developer tooling** — Python utilities, JavaScript applications and browser extensions
-- **AI-assisted development** — rapid prototyping with engineering decisions kept human-led
+I am especially interested in software that can:
 
-### Current operating mode
+- remove a repetitive manual process;
+- monitor changing information;
+- connect tools that were not designed to work together;
+- make financial or operational data easier to act on;
+- turn an experimental idea into a usable product.
 
-| Channel | Active direction |
+> I prefer focused software with a clear job over large systems with no measurable purpose.
+
+| MODE | CURRENT DIRECTION |
 |:--|:--|
-| `BUILD` | Practical automation and productivity tools |
-| `EXPLORE` | FinTech, market data and trading systems |
-| `IMPROVE` | Python architecture, JavaScript and C# |
-| `SHIP` | Focused products that solve real problems |
+| **Building** | Automation and developer utilities |
+| **Exploring** | Trading systems and financial workflows |
+| **Improving** | Python architecture, JavaScript and C# |
+| **Experimenting** | AI-assisted development and rapid prototyping |
+
+</td>
+</tr>
+</table>
+
+<img src="./assets/section-rule.svg" width="100%" alt="" />
+
+<div align="center">
+
+<sub>SELECTED WORK · 01–04</sub>
+
+# Systems built around real problems
+
+Four public projects across market monitoring, desktop automation, developer tooling and bilingual interfaces.
+
+</div>
+
+<table>
+<tr>
+<td width="58%" valign="top">
+
+## 01 / MT5 Zone Monitor
+
+### Real-time market-zone monitoring for MetaTrader 5
+
+A Python application that watches selected MetaTrader 5 symbols, calculates daily and weekly price zones and alerts the user as price approaches an important level.
+
+The project replaces repetitive chart checking with a focused monitoring workflow.
+
+**Python · MetaTrader 5 · Streamlit**
+
+MARKET DATA · PRICE ZONES · ALERTS · AUTOMATION
+
+<a href="https://github.com/jalilahmad/mt5_zone_monitor">Open repository →</a>
+
+<img src="https://raw.githubusercontent.com/jalilahmad/mt5_zone_monitor/main/assets/indicator_preview.png" width="100%" alt="MT5 Zone Monitor interface preview" />
+
+</td>
+<td width="42%" valign="top">
+
+**DOMAIN**  
+Trading tools
+
+**PROBLEM**  
+Continuous manual market observation
+
+**SYSTEM**  
+Zone calculation and live monitoring
+
+**OUTPUT**  
+Actionable alerts
+
+**STATUS**  
+Public
+
+</td>
+</tr>
+</table>
+
+<img src="./assets/section-rule.svg" width="100%" alt="" />
+
+<table>
+<tr>
+<td width="42%" valign="top">
+
+**DOMAIN**  
+Desktop automation
+
+**PROBLEM**  
+A repeated daily application workflow
+
+**SYSTEM**  
+Scheduled interface interaction
+
+**OUTPUT**  
+Hands-off execution
+
+**STATUS**  
+Public
+
+</td>
+<td width="58%" valign="top">
+
+## 02 / Qoder Daily Claim
+
+### Windows workflow automation for a repetitive daily task
+
+A JavaScript and PowerShell utility that performs Qoder’s daily free-credit claim through the desktop application’s normal interface.
+
+The tool focuses on predictable scheduling and normal user-flow automation.
+
+**JavaScript · Node.js · PowerShell · Windows**
+
+DESKTOP CONTROL · SCHEDULING · WORKFLOW AUTOMATION
+
+<a href="https://github.com/jalilahmad/qoder-daily-claim">Open repository →</a>
+
+</td>
+</tr>
+</table>
+
+<img src="./assets/section-rule.svg" width="100%" alt="" />
+
+<table>
+<tr>
+<td width="58%" valign="top">
+
+## 03 / DeepSeek Peak Indicator
+
+### A local Peak and Off-Peak pricing-period indicator
+
+A lightweight DeepSeek Harness Desktop plugin that identifies the current API pricing period and displays a countdown to the next transition.
+
+Its schedule is calculated locally, without an API key or continuous network polling.
+
+**JavaScript · Desktop Plugin · Local Scheduling**
+
+LIGHTWEIGHT UI · TIME LOGIC · NO API KEY · DEVELOPER TOOL
+
+<a href="https://github.com/jalilahmad/deepseek-peak-indicator">Open repository →</a>
+
+<img src="https://raw.githubusercontent.com/jalilahmad/deepseek-peak-indicator/main/docs/screenshots/01-indicator-sidebar.png" width="100%" alt="DeepSeek Peak Indicator interface preview" />
+
+</td>
+<td width="42%" valign="top">
+
+**DOMAIN**  
+Developer tooling
+
+**PROBLEM**  
+Unclear API pricing period
+
+**SYSTEM**  
+Local schedule calculation
+
+**OUTPUT**  
+Status and countdown
+
+**STATUS**  
+Public
+
+</td>
+</tr>
+</table>
+
+<img src="./assets/section-rule.svg" width="100%" alt="" />
+
+<table>
+<tr>
+<td width="42%" valign="top">
+
+**DOMAIN**  
+Accessibility
+
+**PROBLEM**  
+Mixed Persian and English interfaces
+
+**SYSTEM**  
+Direction control for page content
+
+**OUTPUT**  
+Readable RTL/LTR UI
+
+**STATUS**  
+Public
+
+</td>
+<td width="58%" valign="top">
+
+## 04 / ChatGPT RTL Switcher
+
+### Better text-direction control for bilingual AI interfaces
+
+A browser extension that switches page content between right-to-left and left-to-right while preserving the correct direction for code blocks.
+
+It improves the reading and writing experience for Persian users without changing the underlying content.
+
+**JavaScript · Browser Extension · CSS**
+
+RTL · LTR · ACCESSIBILITY · BILINGUAL UI
+
+<a href="https://github.com/jalilahmad/ChatGPT-RTL-Switcher">Open repository →</a>
 
 </td>
 </tr>
 </table>
 
 <div align="center">
-<img src="./assets/dashboard.svg" width="100%" alt="Development focus dashboard" />
+
+<a href="https://github.com/jalilahmad?tab=repositories">
+  <img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-B99A5E?style=for-the-badge&logo=github&logoColor=171A1F" alt="View all repositories" />
+</a>
+
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## Selected systems
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 01 · MT5 Zone Monitor
-
-**Market monitoring and price-zone alerts**
-
-A Python tool that connects to MetaTrader 5, reads Market Watch symbols, calculates important daily and weekly price zones, monitors prices and sends alerts when price approaches those zones.
-
-**Stack:** Python · MetaTrader 5 · Streamlit  
-**Focus:** Market monitoring · Price zones · Alerts
-
-<div align="center"><img src="https://raw.githubusercontent.com/jalilahmad/mt5_zone_monitor/main/assets/indicator_preview.png" width="100%" alt="MT5 Zone Monitor indicator preview" /></div>
-
-[Open repository](https://github.com/jalilahmad/mt5_zone_monitor)
-
-</td>
-<td width="50%" valign="top">
-
-### 02 · Qoder Daily Claim
-
-**Windows desktop workflow automation**
-
-A Windows utility that schedules and performs Qoder's daily free-credit claim through the desktop application's real interface. It automates the normal user flow rather than bypassing the service's claim limits.
-
-**Stack:** JavaScript · Node.js · PowerShell  
-**Focus:** Desktop automation · Scheduling
-
-[Open repository](https://github.com/jalilahmad/qoder-daily-claim)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 03 · ChatGPT RTL Switcher
-
-**Right-to-left and left-to-right text control**
-
-A browser extension for switching text direction on ChatGPT-related websites while leaving code blocks correctly formatted.
-
-**Stack:** JavaScript · Browser Extensions  
-**Focus:** RTL interfaces · Accessibility · Persian reading experience
-
-[Open repository](https://github.com/jalilahmad/ChatGPT-RTL-Switcher)
-
-</td>
-<td width="50%" valign="top">
-
-### 04 · DeepSeek Peak Indicator
-
-**A lightweight pricing-period indicator**
-
-A DeepSeek Harness plugin that displays whether the current API pricing period is Peak or Off-Peak and shows a countdown to the next transition. Its schedule is computed locally without an API key or network polling.
-
-**Stack:** JavaScript · DeepSeek Harness plugin  
-**Focus:** Local scheduling · Desktop tooling · Lightweight UI
-
-<div align="center"><img src="https://raw.githubusercontent.com/jalilahmad/deepseek-peak-indicator/main/docs/screenshots/01-indicator-sidebar.png" width="100%" alt="DeepSeek Peak Indicator in the application sidebar" /></div>
-
-[Open repository](https://github.com/jalilahmad/deepseek-peak-indicator)
-
-</td>
-</tr>
-</table>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## Technology control panel
+<img src="./assets/section-rule.svg" width="100%" alt="" />
 
 <div align="center">
 
-**Languages and frameworks**
+<sub>CAPABILITY MAP</sub>
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,cs,dotnet,nodejs&theme=dark" alt="Languages and frameworks" />
+# Where code becomes a working system
 
-<br/><br/>
-
-**Web and development tools**
-
-<img src="https://skillicons.dev/icons?i=html,css,git,github,vscode,visualstudio,powershell&theme=dark" alt="Web and development tools" />
+<img src="./assets/focus-map.svg" width="100%" alt="Software development focus map" />
 
 </div>
 
 <table>
 <tr>
-<td width="25%" align="center">
+<td width="25%" valign="top">
 
-**AUTOMATE**
+### Automate
 
 Browser workflows  
-Windows tasks  
-Scheduled processes  
-Monitoring
+Desktop processes  
+Scheduled operations  
+Monitoring tasks
 
 </td>
-<td width="25%" align="center">
+<td width="25%" valign="top">
 
-**BUILD**
+### Engineer
 
 Python utilities  
 JavaScript tools  
 C# applications  
-Extensions
+System integrations
 
 </td>
-<td width="25%" align="center">
+<td width="25%" valign="top">
 
-**FINANCE**
+### Finance
 
-Accounting software  
+Accounting workflows  
 Market monitoring  
 Trading utilities  
-Business systems
+Operational data
 
 </td>
-<td width="25%" align="center">
+<td width="25%" valign="top">
 
-**ACCELERATE**
+### Experiment
 
 AI-assisted coding  
-Rapid prototyping  
-Product experiments  
-Iteration
+Rapid prototypes  
+Small products  
+Developer workflows
 
 </td>
 </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<div align="center">
 
-## Live telemetry
+<img src="https://skillicons.dev/icons?i=python,js,ts,cs,dotnet,nodejs,html,css,git,github,vscode,visualstudio,powershell&theme=dark&perline=13" alt="Technology stack" />
+
+</div>
+
+<img src="./assets/section-rule.svg" width="100%" alt="" />
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=jalilahmad&show_icons=true&include_all_commits=true&rank_icon=percentile&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&icon_color=D0A85C" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=jalilahmad&show_icons=true&include_all_commits=true&rank_icon=percentile&hide_border=true&bg_color=FFFFFF&title_color=1F2328&text_color=57606A&icon_color=9A6E24" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=jalilahmad&show_icons=true&include_all_commits=true&rank_icon=percentile&hide_border=true" alt="GitHub statistics" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=jalilahmad&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=jalilahmad&layout=compact&langs_count=8&hide_border=true&bg_color=FFFFFF&title_color=1F2328&text_color=57606A" />
-  <img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jalilahmad&layout=compact&langs_count=8&hide_border=true" alt="Most used public repository languages" />
-</picture>
+<sub>PUBLIC GITHUB SIGNAL</sub>
 
-<br/><br/>
+# Activity, languages and continuity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=jalilahmad&hide_border=true&background=0D1117&stroke=30363D&ring=D0A85C&fire=D0A85C&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=D0A85C&sideLabels=8B949E&dates=6E7681" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=jalilahmad&hide_border=true&background=FFFFFF&stroke=D0D7DE&ring=9A6E24&fire=9A6E24&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=9A6E24&sideLabels=57606A&dates=6E7781" />
-  <img width="70%" src="https://streak-stats.demolab.com?user=jalilahmad&hide_border=true" alt="GitHub contribution streak" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=jalilahmad&show_icons=true&include_all_commits=true&hide_border=true&hide_title=true&bg_color=0D1117&text_color=9CA3AF&icon_color=B99A5E" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=jalilahmad&show_icons=true&include_all_commits=true&hide_border=true&hide_title=true&bg_color=FFFFFF&text_color=4B5563&icon_color=8A6A36" />
+  <img width="52%" src="https://github-readme-stats.vercel.app/api?username=jalilahmad&show_icons=true&include_all_commits=true&hide_border=true" alt="GitHub statistics" />
 </picture>
 
-<br/><br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=jalilahmad&layout=compact&langs_count=6&hide_border=true&hide_title=true&bg_color=0D1117&text_color=9CA3AF" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=jalilahmad&layout=compact&langs_count=6&hide_border=true&hide_title=true&bg_color=FFFFFF&text_color=4B5563" />
+  <img width="39%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jalilahmad&layout=compact&langs_count=6&hide_border=true" alt="Most used public repository languages" />
+</picture>
+
+<br /><br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=jalilahmad&bg_color=0D1117&color=8B949E&line=D0A85C&point=E6EDF3&area=true&area_color=334155&hide_border=true&custom_title=Contribution%20Signal" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=jalilahmad&bg_color=FFFFFF&color=57606A&line=9A6E24&point=1F2328&area=true&area_color=E2E8F0&hide_border=true&custom_title=Contribution%20Signal" />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jalilahmad&hide_border=true" alt="GitHub contribution activity graph" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=jalilahmad&bg_color=0D1117&color=9CA3AF&line=B99A5E&point=F3EFE6&area=true&area_color=4B4436&hide_border=true&custom_title=Development%20Activity" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=jalilahmad&bg_color=FFFFFF&color=4B5563&line=8A6A36&point=171A1F&area=true&area_color=E8DFCF&hide_border=true&custom_title=Development%20Activity" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jalilahmad&hide_border=true" alt="GitHub development activity" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jalilahmad/jalilahmad/output/contribution-art-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jalilahmad/jalilahmad/output/contribution-art.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/jalilahmad/jalilahmad/output/contribution-art.svg" alt="Animated contribution history" />
 </picture>
 
 </div>
 
-<sub>Public language statistics reflect repository contents, not total experience or proficiency. Private and local work is not included.</sub>
+<sub>
+Public repository statistics describe visible GitHub activity. They are not a complete measurement of professional experience or technical proficiency.
+</sub>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## Contribution stream
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jalilahmad/jalilahmad/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jalilahmad/jalilahmad/output/github-snake.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/jalilahmad/jalilahmad/output/github-snake.svg" alt="Animated GitHub contribution snake" />
-</picture>
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## فارسی
+<img src="./assets/section-rule.svg" width="100%" alt="" />
 
 <div dir="rtl">
 
-### درباره من
+<div align="center">
 
-من توسعه‌دهنده نرم‌افزار هستم و روی ساخت ابزارهایی تمرکز دارم که کارهای تکراری را حذف کنند، فرایندها را سریع‌تر کنند و مسائل واقعی را به سیستم‌های ساده و قابل‌اعتماد تبدیل کنند.
+<sub>نسخه فارسی</sub>
 
-به توسعه نرم‌افزار در حوزه‌های زیر علاقه دارم:
-
-- اتوماسیون فرایندها و کارهای روزمره
-- ابزارهای کاربردی و پردازش داده با پایتون
-- برنامه‌های جاوااسکریپتی و افزونه‌های مرورگر
-- نرم‌افزارهای مالی و حسابداری با سی‌شارپ
-- مانیتورینگ بازار و ابزارهای مرتبط با ترید
-- توسعه سریع محصولات با کمک هوش مصنوعی
-
-برای من برنامه‌نویسی فقط نوشتن کد نیست؛ هدف ساخت سیستمی است که در زمان صرفه‌جویی کند، خطا را کاهش دهد و انجام کارهای پیچیده را ساده‌تر کند.
+# ساخت ابزارهایی برای ساده‌تر شدن کارهای واقعی
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<table>
+<tr>
+<td width="67%" valign="top" dir="rtl">
 
-## Engineering principles
+## درباره من
 
-1. Automate repetition before it becomes routine.
-2. Build the smallest useful version, then improve it.
-3. Prefer clear systems over unnecessary complexity.
-4. Treat financial software as reliability-critical software.
-5. Use AI to accelerate judgment, not replace it.
-6. Measure usefulness by the problem solved, not the code written.
+من توسعه‌دهنده نرم‌افزار هستم و به ساخت سیستم‌هایی علاقه دارم که یک کار تکراری، زمان‌بر یا پیچیده را به فرایندی ساده‌تر و قابل‌اعتماد تبدیل کنند.
+
+تمرکز اصلی من روی پایتون، جاوااسکریپت و سی‌شارپ است. در کنار توسعه عمومی نرم‌افزار، به اتوماسیون، برنامه‌های مالی و حسابداری، ابزارهای مرتبط با بازار و ترید، افزونه‌های مرورگر و ابزارهای کوچک توسعه‌دهندگان علاقه دارم.
+
+در پروژه‌ها سعی می‌کنم ابتدا مسئله واقعی را پیدا کنم و سپس کوچک‌ترین نسخه کاربردی آن را بسازم. هدف من صرفاً تولید کد بیشتر نیست؛ نرم‌افزار باید زمان ذخیره کند، خطا را کم کند یا دسترسی به اطلاعات را بهتر کند.
+
+همچنین از هوش مصنوعی و وایب کدینگ برای آزمایش سریع‌تر ایده‌ها استفاده می‌کنم، اما معماری، بررسی خروجی و تصمیم‌های اصلی مهندسی باید تحت کنترل انسان باقی بمانند.
+
+</td>
+<td width="33%" valign="top">
+
+**تمرکز اصلی**
+
+اتوماسیون  
+نرم‌افزار مالی  
+ابزارهای ترید  
+برنامه‌های کاربردی
+
+**زبان‌ها**
+
+Python  
+JavaScript  
+C#
+
+**روش کار**
+
+مسئله  
+↓  
+نسخه کاربردی  
+↓  
+اندازه‌گیری  
+↓  
+بهبود
+
+</td>
+</tr>
+</table>
+
+</div>
+
+<img src="./assets/section-rule.svg" width="100%" alt="" />
 
 <div align="center">
 
-### Connect
+<img src="./assets/quote-panel.svg" width="100%" alt="Build useful systems and remove repetitive work" />
 
-For project updates and collaboration, visit my GitHub profile and public repositories.
+### Selected collaborations
 
-<a href="https://github.com/jalilahmad"><img src="https://img.shields.io/badge/OPEN_GITHUB_PROFILE-172331?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Open GitHub profile" /></a>
+Automation systems · Financial software · Trading utilities  
+Browser extensions · Developer tools · AI-assisted products
 
-<br/><br/>
+<a href="https://github.com/jalilahmad">
+  <img src="https://img.shields.io/badge/CONTACT_VIA_GITHUB-171A1F?style=for-the-badge&logo=github&logoColor=F3EFE6" alt="Contact via GitHub" />
+</a>
 
-<sub>JALIL AHMAD FAZELI · AUTOMATION · SOFTWARE · FINANCE</sub>
+<sub>JALIL AHMAD FAZELI · SOFTWARE · AUTOMATION · FINANCIAL SYSTEMS</sub>
 
 </div>
