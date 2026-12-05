@@ -1,27 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" fill="none">
   <defs>
-    <linearGradient id="a" x1="80" y1="30" x2="850" y2="210" gradientUnits="userSpaceOnUse">
+    <linearGradient id="accent" x1="110" y1="80" x2="1080" y2="620" gradientUnits="userSpaceOnUse">
       <stop stop-color="#35D6C5"/><stop offset=".52" stop-color="#5B8CFF"/><stop offset="1" stop-color="#A78BFA"/>
     </linearGradient>
-    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#35D6C5" stop-opacity=".2"/><stop offset="1" stop-color="#8B5CF6" stop-opacity=".04"/>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#142633"/><stop offset="1" stop-color="#15182B"/>
     </linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M24 0H0V24" stroke="currentColor" stroke-opacity=".09" stroke-width="1"/>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#35D6C5" stop-opacity=".16"/><stop offset="1" stop-color="#8B5CF6" stop-opacity=".02"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" stroke="#A9C2D8" stroke-opacity=".07" stroke-width="1"/>
     </pattern>
   </defs>
-  <rect x="1" y="1" width="958" height="228" rx="22" stroke="currentColor" stroke-opacity=".16"/>
-  <rect x="2" y="2" width="956" height="226" rx="21" fill="url(#grid)"/>
-  <circle cx="480" cy="115" r="148" stroke="url(#a)" stroke-opacity=".28" stroke-dasharray="3 9"/>
-  <circle cx="480" cy="115" r="112" stroke="currentColor" stroke-opacity=".13"/>
-  <path d="M84 174 214 44h116M630 185l104-104h142" stroke="url(#a)" stroke-width="1.5" stroke-linecap="round" opacity=".65"/>
-  <path d="M150 198h165m330-166h165" stroke="currentColor" stroke-opacity=".18"/>
-  <rect x="388" y="48" width="184" height="134" rx="26" fill="url(#b)" stroke="url(#a)" stroke-opacity=".8"/>
-  <path d="m435 91-25 24 25 24M525 91l25 24-25 24M500 83l-40 83" stroke="url(#a)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="214" cy="44" r="5" fill="#35D6C5"/><circle cx="876" cy="81" r="5" fill="#A78BFA"/>
-  <circle cx="315" cy="198" r="3" fill="#5B8CFF"/><circle cx="630" cy="19" r="3" fill="#35D6C5"/>
-  <g fill="currentColor" fill-opacity=".42" font-family="monospace" font-size="10" letter-spacing="2">
-    <text x="72" y="32">BUILD / AUTOMATE / IMPROVE</text>
-    <text x="730" y="211">SYSTEMS IN MOTION</text>
+
+  <rect x="1" y="1" width="1198" height="698" rx="28" fill="#0D1420" stroke="#71869D" stroke-opacity=".28"/>
+  <rect x="2" y="2" width="1196" height="696" rx="27" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <text x="72" y="66" fill="#6F8CA5" font-family="monospace" font-size="13" letter-spacing="3">INDEPENDENT DEVELOPER  /  PROFILE</text>
+  <text x="72" y="145" fill="#F0F6FC" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" letter-spacing="-.8">Jalil Ahmad Fazeli</text>
+  <text x="74" y="190" fill="#AFC2D5" font-family="Arial, Helvetica, sans-serif" font-size="22">Software Developer</text>
+  <text x="74" y="225" fill="#6F8CA5" font-family="Arial, Helvetica, sans-serif" font-size="17">Automation  ·  Financial Software  ·  Developer Tools</text>
+
+  <!-- Abstract systems graphic -->
+  <g transform="translate(865 138)">
+    <circle r="122" stroke="url(#accent)" stroke-opacity=".38" stroke-width="1.5" stroke-dasharray="3 10"/>
+    <circle r="91" stroke="#9CB4C9" stroke-opacity=".17"/>
+    <circle r="61" stroke="url(#accent)" stroke-opacity=".55"/>
+    <path d="M-160 0H-92M92 0H160M0-160V-92M0 92V160" stroke="url(#accent)" stroke-opacity=".6"/>
+    <rect x="-53" y="-53" width="106" height="106" rx="24" fill="url(#glow)" stroke="url(#accent)" stroke-opacity=".85"/>
+    <path d="m-22-17-19 17 19 17M22-17 41 0 22 17M11-29-11 29" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="-122" cy="-72" r="5" fill="#35D6C5"/><circle cx="122" cy="72" r="5" fill="#A78BFA"/>
+    <circle cx="0" cy="-122" r="4" fill="#5B8CFF"/><circle cx="0" cy="122" r="4" fill="#35D6C5"/>
   </g>
+  <path d="M72 282H1128" stroke="#71869D" stroke-opacity=".3"/>
+  <text x="72" y="326" fill="#DCE8F5" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="1">SELECTED WORK</text>
+  <text x="1128" y="326" fill="#6F8CA5" font-family="monospace" font-size="12" text-anchor="end" letter-spacing="2">01 — 04</text>
+
+  <!-- Project cards -->
+  <g>
+    <rect x="72" y="354" width="510" height="112" rx="16" fill="url(#panel)" stroke="#6E8AA4" stroke-opacity=".25"/>
+    <rect x="72" y="354" width="3" height="112" rx="1.5" fill="#35D6C5"/>
+    <text x="98" y="391" fill="#F0F6FC" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">MT5 Zone Monitor</text>
+    <text x="98" y="424" fill="#9FB2C5" font-family="Arial, Helvetica, sans-serif" font-size="15">Market monitoring &amp; price-zone alerts</text>
+    <text x="548" y="391" fill="#35D6C5" font-family="monospace" font-size="12" text-anchor="end">PY</text>
+
+    <rect x="618" y="354" width="510" height="112" rx="16" fill="url(#panel)" stroke="#6E8AA4" stroke-opacity=".25"/>
+    <rect x="618" y="354" width="3" height="112" rx="1.5" fill="#5B8CFF"/>
+    <text x="644" y="391" fill="#F0F6FC" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Qoder Daily Claim</text>
+    <text x="644" y="424" fill="#9FB2C5" font-family="Arial, Helvetica, sans-serif" font-size="15">Windows desktop workflow automation</text>
+    <text x="1094" y="391" fill="#7EA4FF" font-family="monospace" font-size="12" text-anchor="end">JS</text>
+
+    <rect x="72" y="484" width="510" height="112" rx="16" fill="url(#panel)" stroke="#6E8AA4" stroke-opacity=".25"/>
+    <rect x="72" y="484" width="3" height="112" rx="1.5" fill="#A78BFA"/>
+    <text x="98" y="521" fill="#F0F6FC" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">DeepSeek Peak Indicator</text>
+    <text x="98" y="554" fill="#9FB2C5" font-family="Arial, Helvetica, sans-serif" font-size="15">Local pricing-period indicator</text>
+    <text x="548" y="521" fill="#B69BFF" font-family="monospace" font-size="12" text-anchor="end">JS</text>
+
+    <rect x="618" y="484" width="510" height="112" rx="16" fill="url(#panel)" stroke="#6E8AA4" stroke-opacity=".25"/>
+    <rect x="618" y="484" width="3" height="112" rx="1.5" fill="#35D6C5"/>
+    <text x="644" y="521" fill="#F0F6FC" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">ChatGPT RTL Switcher</text>
+    <text x="644" y="554" fill="#9FB2C5" font-family="Arial, Helvetica, sans-serif" font-size="15">RTL/LTR control for ChatGPT interfaces</text>
+    <text x="1094" y="521" fill="#35D6C5" font-family="monospace" font-size="12" text-anchor="end">EXT</text>
+  </g>
+
+  <!-- Footer -->
+  <path d="M72 624H1128" stroke="#71869D" stroke-opacity=".3"/>
+  <text x="72" y="660" fill="#6F8CA5" font-family="monospace" font-size="12" letter-spacing="2">TOOLKIT</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600">
+    <rect x="176" y="638" width="100" height="34" rx="17" fill="#172B35" stroke="#35D6C5" stroke-opacity=".5"/>
+    <text x="226" y="660" fill="#8CE7DD" text-anchor="middle">Python</text>
+    <rect x="290" y="638" width="126" height="34" rx="17" fill="#1A2940" stroke="#5B8CFF" stroke-opacity=".5"/>
+    <text x="353" y="660" fill="#A8C1FF" text-anchor="middle">JavaScript</text>
+    <rect x="430" y="638" width="74" height="34" rx="17" fill="#28243F" stroke="#A78BFA" stroke-opacity=".5"/>
+    <text x="467" y="660" fill="#C7B4FF" text-anchor="middle">C#</text>
+  </g>
+  <text x="1128" y="660" fill="#6F8CA5" font-family="monospace" font-size="12" text-anchor="end" letter-spacing="2">BUILD / AUTOMATE / IMPROVE</text>
 </svg>
